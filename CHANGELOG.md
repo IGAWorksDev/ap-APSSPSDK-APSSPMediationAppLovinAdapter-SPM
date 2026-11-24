@@ -20,12 +20,20 @@
 
 ```swift
 .package(url: "https://github.com/IGAWorksDev/ap-APSSPSDK-APSSPMediationAppLovinAdapter-SPM.git",
-         exact: "13060400.0.1")
+         exact: "13070000.0.0")
 ```
 
 > `Other Linker Flags` 에 **`-ObjC`** 추가 필수. 미설정 시 어댑터가 런타임에 인식되지 않습니다.
 
 ---
+
+## 13070000.0.0
+
+AppLovinSDK `13.7.0` 대응
+어댑터 버전 `13.7.0.0`
+APSSPSDK `3.4.0` 이상
+
+2026-11-24
 
 ## 13060400.0.1
 
