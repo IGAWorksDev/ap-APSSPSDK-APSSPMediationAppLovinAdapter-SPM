@@ -10,22 +10,15 @@
 ## 최소 요구사항
 
 | 항목 | 요구 버전 |
-|---|---|
-| **APSSPSDK (코어)** | `3.4.0` 이상 |
-| **iOS Deployment Target** | **`13.0` 이상** |
-| Swift Tools | `5.9` 이상 |
-| 네트워크 SDK | `AppLovinSDK` |
+|---
 
-**설치**
+## 13070000.0.2
 
-```swift
-.package(url: "https://github.com/IGAWorksDev/ap-APSSPSDK-APSSPMediationAppLovinAdapter-SPM.git",
-         exact: "13070000.0.0")
-```
+AppLovinSDK `13.7.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
 
-> `Other Linker Flags` 에 **`-ObjC`** 추가 필수. 미설정 시 어댑터가 런타임에 인식되지 않습니다.
-
----
+2026-12-07
 
 ## 13070000.0.0
 
@@ -34,6 +27,14 @@ AppLovinSDK `13.7.0` 대응
 APSSPSDK `3.4.0` 이상
 
 2026-11-24
+
+## 13060400.0.2
+
+AppLovinSDK `13.6.4` 대응 · SPM 개별 배포 시작
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 13060400.0.1
 
@@ -51,6 +52,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-08-31
 
+## 13060300.0.2
+
+AppLovinSDK `13.6.3` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 13060300.0.1
 
 AppLovinSDK `13.6.3` 대응
@@ -66,6 +75,14 @@ AppLovinSDK `13.6.3` 대응
 APSSPSDK `3.4.0` 이상
 
 2026-08-31
+
+## 13060200.0.2
+
+AppLovinSDK `13.6.2` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 13060200.0.1
 
@@ -83,6 +100,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-08-31
 
+## 13060100.0.2
+
+AppLovinSDK `13.6.1` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 13060100.0.1
 
 AppLovinSDK `13.6.1` 대응
@@ -98,6 +123,14 @@ AppLovinSDK `13.6.1` 대응
 APSSPSDK `3.4.0` 이상
 
 2026-08-31
+
+## 13060000.0.2
+
+AppLovinSDK `13.6.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 13060000.0.1
 
@@ -115,6 +148,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-08-31
 
+## 13050100.0.2
+
+AppLovinSDK `13.5.1` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 13050100.0.1
 
 AppLovinSDK `13.5.1` 대응
@@ -130,6 +171,14 @@ AppLovinSDK `13.5.1` 대응
 APSSPSDK `3.4.0` 이상
 
 2026-08-31
+
+## 13050000.0.2
+
+AppLovinSDK `13.5.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 13050000.0.1
 
@@ -147,6 +196,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-08-31
 
+## 13040000.0.2
+
+AppLovinSDK `13.4.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 13040000.0.1
 
 AppLovinSDK `13.4.0` 대응
@@ -162,4 +219,3 @@ AppLovinSDK `13.4.0` 대응
 APSSPSDK `3.4.0` 이상
 
 2026-08-31
-
