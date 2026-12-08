@@ -38,7 +38,7 @@
 
 AppLovinSDK `13.7.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -55,7 +55,7 @@ APSSPSDK `3.4.0` 이상
 
 AppLovinSDK `13.6.4` 대응 · SPM 개별 배포 시작
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -80,7 +80,7 @@ APSSPSDK `3.4.0` 이상
 
 AppLovinSDK `13.6.3` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -105,7 +105,7 @@ APSSPSDK `3.4.0` 이상
 
 AppLovinSDK `13.6.2` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -130,7 +130,7 @@ APSSPSDK `3.4.0` 이상
 
 AppLovinSDK `13.6.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -155,7 +155,7 @@ APSSPSDK `3.4.0` 이상
 
 AppLovinSDK `13.6.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -180,7 +180,7 @@ APSSPSDK `3.4.0` 이상
 
 AppLovinSDK `13.5.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -205,7 +205,7 @@ APSSPSDK `3.4.0` 이상
 
 AppLovinSDK `13.5.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -230,7 +230,7 @@ APSSPSDK `3.4.0` 이상
 
 AppLovinSDK `13.4.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
